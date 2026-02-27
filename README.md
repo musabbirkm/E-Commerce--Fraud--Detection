@@ -28,6 +28,7 @@ Interactive Streamlit dashboard for:
 
 ## Installation
 ```bash
-git clone https://github.com/yourusername/ecommerce-fraud-detection.git
-cd ecommerce-fraud-detection
+m
+git clone https://github.com/musabbirkm/E-Commerce--Fraud--Detection.git
+cd E-Commerce--Fraud--Detection
 pip install -r requirements.txt
