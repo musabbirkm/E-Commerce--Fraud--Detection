@@ -1,0 +1,101 @@
+================================================================================
+E-COMMERCE FRAUD DETECTION MODEL REPORT
+================================================================================
+
+DATASET INFORMATION
+----------------------------------------
+Total samples: 396,937
+Features: 24
+Fraud rate: 94.42%
+Fraud count: 374,777
+Normal count: 22,160
+
+TRAINING CONFIGURATION
+----------------------------------------
+Train size: 317,549
+Test size: 79,388
+SMOTE applied: Yes
+Train fraud rate (after SMOTE): 50.00%
+
+MODEL PERFORMANCE
+----------------------------------------
+
+Logistic Regression:
+  Accuracy: 0.9974
+  Precision: 1.0000
+  Recall: 0.9972
+  F1-Score: 0.9986
+  ROC-AUC: 1.0000
+
+Random Forest:
+  Accuracy: 0.9997
+  Precision: 1.0000
+  Recall: 0.9997
+  F1-Score: 0.9999
+  ROC-AUC: 1.0000
+
+XGBoost:
+  Accuracy: 1.0000
+  Precision: 1.0000
+  Recall: 1.0000
+  F1-Score: 1.0000
+  ROC-AUC: 1.0000
+
+Isolation Forest:
+  Accuracy: 0.1250
+  Precision: 0.9120
+  Recall: 0.0810
+  F1-Score: 0.1488
+  ROC-AUC: 0.4807
+
+========================================
+BEST MODEL: XGBoost
+F1-Score: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+ROC-AUC: 1.0000
+
+FEATURE INFORMATION
+----------------------------------------
+Number of features: 24
+Features used:
+   1. TotalAmount
+   2. Quantity
+   3. Price
+   4. Hour
+   5. Weekday
+   6. AvgPurchaseValue
+   7. StdPurchaseValue
+   8. MaxPurchaseValue
+   9. CustomerLifetimeValue
+  10. TotalInvoices
+  11. AvgPurchaseFrequency
+  12. NightPurchaseFlag
+  13. WeekendPurchaseFlag
+  14. TimeSinceLastPurchase
+  15. TransactionsLastHour
+  16. PriceDeviation
+  17. PriceDeviationFlag
+  18. BulkPurchaseFlag
+  19. HighValueTransactionFlag
+  20. CountryRiskScore
+  21. UnusualTimeFlag
+  22. TransactionFrequencyScore
+  23. VelocityScore
+  24. ItemsPerInvoice
+
+Top 10 Most Important Features:
+   1. VelocityScore: 0.9944
+   2. TransactionsLastHour: 0.0038
+   3. BulkPurchaseFlag: 0.0007
+   4. TotalAmount: 0.0002
+   5. HighValueTransactionFlag: 0.0001
+   6. TransactionFrequencyScore: 0.0001
+   7. PriceDeviationFlag: 0.0001
+   8. Hour: 0.0001
+   9. Price: 0.0001
+  10. AvgPurchaseFrequency: 0.0001
+
+================================================================================
+END OF REPORT
+================================================================================

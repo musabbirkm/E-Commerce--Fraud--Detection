@@ -1,0 +1,111 @@
+Ensured directory exists: /E-Commerce Fraud Detection/data/raw
+Ensured directory exists: /E-Commerce Fraud Detection/data/processed
+Ensured directory exists: /E-Commerce Fraud Detection/models
+Ensured directory exists: /E-Commerce Fraud Detection/reports
+Ensured directory exists: /E-Commerce Fraud Detection/reports/figures
+2026-02-26 02:20:10,855 - INFO - ============================================================
+2026-02-26 02:20:10,855 - INFO - STARTING MODEL TRAINING PIPELINE
+2026-02-26 02:20:10,855 - INFO - ============================================================
+2026-02-26 02:20:10,856 - INFO - Step 1: Loading data...
+2026-02-26 02:20:11,946 - INFO - Data loaded: (396937, 25)
+2026-02-26 02:20:11,946 - INFO - Columns in data: ['TotalAmount', 'Quantity', 'Price', 'Hour', 'Weekday', 'AvgPurchaseValue', 'StdPurchaseValue', 'MaxPurchaseValue', 'CustomerLifetimeValue', 'TotalInvoices', 'AvgPurchaseFrequency', 'NightPurchaseFlag', 'WeekendPurchaseFlag', 'TimeSinceLastPurchase', 'TransactionsLastHour', 'PriceDeviation', 'PriceDeviationFlag', 'BulkPurchaseFlag', 'HighValueTransactionFlag', 'CountryRiskScore', 'UnusualTimeFlag', 'TransactionFrequencyScore', 'VelocityScore', 'ItemsPerInvoice', 'Fraud_Label']
+2026-02-26 02:20:11,968 - INFO - Features: 24
+2026-02-26 02:20:11,973 - INFO - Target distribution: {1: 374777, 0: 22160}
+2026-02-26 02:20:11,973 - INFO - Step 2: Preparing data...
+2026-02-26 02:20:14,475 - INFO - SMOTE applied. Training shape: (599642, 24)
+2026-02-26 02:20:14,479 - INFO - New target distribution: {1: 299821, 0: 299821}
+2026-02-26 02:20:14,480 - INFO - Train size: 317549, Test size: 79388
+2026-02-26 02:20:14,480 - INFO - Fraud rate in train: 50.00%
+2026-02-26 02:20:14,480 - INFO - Step 3: Training models...
+2026-02-26 02:20:14,480 - INFO - Training Logistic Regression...
+2026-02-26 02:20:20,636 - INFO - Logistic Regression training completed
+2026-02-26 02:20:20,636 - INFO - Training Random Forest...
+2026-02-26 02:21:16,402 - INFO - Random Forest training completed
+2026-02-26 02:21:16,402 - INFO - Training XGBoost...
+2026-02-26 02:21:20,693 - INFO - XGBoost training completed
+2026-02-26 02:21:20,693 - INFO - Training Isolation Forest...
+2026-02-26 02:21:24,376 - INFO - Isolation Forest training completed
+2026-02-26 02:21:24,487 - INFO - 
+Logistic Regression Results:
+2026-02-26 02:21:24,488 - INFO - Accuracy: 0.9974
+2026-02-26 02:21:24,488 - INFO - Precision: 1.0000
+2026-02-26 02:21:24,488 - INFO - Recall: 0.9972
+2026-02-26 02:21:24,488 - INFO - F1-Score: 0.9986
+2026-02-26 02:21:24,488 - INFO - ROC-AUC: 1.0000
+2026-02-26 02:21:24,863 - INFO - 
+Random Forest Results:
+2026-02-26 02:21:24,863 - INFO - Accuracy: 0.9997
+2026-02-26 02:21:24,864 - INFO - Precision: 1.0000
+2026-02-26 02:21:24,864 - INFO - Recall: 0.9997
+2026-02-26 02:21:24,864 - INFO - F1-Score: 0.9999
+2026-02-26 02:21:24,864 - INFO - ROC-AUC: 1.0000
+2026-02-26 02:21:25,102 - INFO - 
+XGBoost Results:
+2026-02-26 02:21:25,102 - INFO - Accuracy: 1.0000
+2026-02-26 02:21:25,102 - INFO - Precision: 1.0000
+2026-02-26 02:21:25,102 - INFO - Recall: 1.0000
+2026-02-26 02:21:25,102 - INFO - F1-Score: 1.0000
+2026-02-26 02:21:25,102 - INFO - ROC-AUC: 1.0000
+2026-02-26 02:21:25,924 - INFO - 
+Isolation Forest Results:
+2026-02-26 02:21:25,924 - INFO - Accuracy: 0.1250
+2026-02-26 02:21:25,924 - INFO - Precision: 0.9120
+2026-02-26 02:21:25,924 - INFO - Recall: 0.0810
+2026-02-26 02:21:25,924 - INFO - F1-Score: 0.1488
+2026-02-26 02:21:25,924 - INFO - ROC-AUC: 0.4807
+2026-02-26 02:21:25,924 - INFO - 
+Best Model: XGBoost with F1-Score: 1.0000
+2026-02-26 02:21:25,924 - INFO - Step 4: Generating visualizations...
+2026-02-26 02:21:27,367 - INFO - Model comparison plot saved to /E-Commerce Fraud Detection/reports/figures/model_comparison.png
+2026-02-26 02:21:28,963 - INFO - Confusion matrices saved to /E-Commerce Fraud Detection/reports/figures/confusion_matrices.png
+2026-02-26 02:21:29,738 - INFO - ROC curves saved to /E-Commerce Fraud Detection/reports/figures/roc_curves.png
+2026-02-26 02:21:30,498 - INFO - Feature importance plot saved to /E-Commerce Fraud Detection/reports/figures/feature_importance.png
+2026-02-26 02:21:31,644 - INFO - SHAP summary plot saved to /E-Commerce Fraud Detection/reports/figures/shap_summary.png
+2026-02-26 02:21:31,644 - INFO - Step 5: Generating report...
+2026-02-26 02:21:31,648 - INFO - Report saved to /E-Commerce Fraud Detection/reports/final_report.txt
+
+Report generated: /E-Commerce Fraud Detection/reports/final_report.txt
+2026-02-26 02:21:31,648 - INFO - Step 6: Saving models...
+2026-02-26 02:21:31,740 - INFO - Models saved to /E-Commerce Fraud Detection/models
+2026-02-26 02:21:31,740 - INFO - Files saved:
+2026-02-26 02:21:31,740 - INFO -   - fraud_model.pkl (best model)
+2026-02-26 02:21:31,740 - INFO -   - scaler.pkl (feature scaler)
+2026-02-26 02:21:31,740 - INFO -   - feature_columns.pkl (feature names)
+2026-02-26 02:21:31,740 - INFO -   - all_models.pkl (all trained models)
+
+============================================================
+MODEL TRAINING COMPLETED SUCCESSFULLY!
+============================================================
+Best Model: XGBoost
+Models saved to: /E-Commerce Fraud Detection/models
+Reports saved to: /E-Commerce Fraud Detection/reports
+Figures saved to: /E-Commerce Fraud Detection/reports/figures
+============================================================
+
+----------------------------------------
+MODEL PERFORMANCE SUMMARY
+----------------------------------------
+
+Logistic Regression:
+  F1-Score:  0.9986
+  Precision: 1.0000
+  Recall:    0.9972
+  ROC-AUC:   1.0000
+
+Random Forest:
+  F1-Score:  0.9999
+  Precision: 1.0000
+  Recall:    0.9997
+  ROC-AUC:   1.0000
+
+XGBoost:
+  F1-Score:  1.0000
+  Precision: 1.0000
+  Recall:    1.0000
+  ROC-AUC:   1.0000
+
+Isolation Forest:
+  F1-Score:  0.1488
+  Precision: 0.9120
+  Recall:    0.0810
+  ROC-AUC:   0.4807

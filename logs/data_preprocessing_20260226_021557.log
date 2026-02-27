@@ -1,0 +1,11 @@
+Ensured directory exists: /E-Commerce Fraud Detection/data/raw
+Ensured directory exists: /E-Commerce Fraud Detection/data/processed
+Ensured directory exists: /E-Commerce Fraud Detection/models
+Ensured directory exists: /E-Commerce Fraud Detection/reports
+Ensured directory exists: /E-Commerce Fraud Detection/reports/figures
+
+============================================================
+PREPROCESSING COMPLETED SUCCESSFULLY!
+============================================================
+Cleaned data saved to: /E-Commerce Fraud Detection/data/processed/cleaned_data.csv
+============================================================
