@@ -172,8 +172,8 @@ Max Transaction Value: £168,469.60
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ecommerce-fraud-detection.git
-cd ecommerce-fraud-detection
+git clone https://github.com/musabbirkm/E-Commerce--Fraud--Detection.git
+cd E-Commerce--Fraud--Detection
 
 # Create virtual environment
 python -m venv venv
